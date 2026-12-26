@@ -1,8 +1,8 @@
-name: Déployer sur GitHub Pages
+name: Deployer sur GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, dev, V3]
   workflow_dispatch:
 
 permissions:
